@@ -1,0 +1,22 @@
+# Byte-compiled / cache
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# R related
+.Rhistory
+.RData
+.Rproj.user/
+
+# Data files (keep only small sample CSVs)
+data/
+*.csv
+*.xlsx
+*.db
+
+# Reports
+~$*.docx
+
+# OS / Editor files
+.DS_Store
+Thumbs.db
